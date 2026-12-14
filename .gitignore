@@ -99,3 +99,4 @@ tests/visual/**/our_*.png
 # Keep original reference images
 !tests/visual/**/original_*.svg
 !tests/visual/**/original_*.png
+.zcode/
