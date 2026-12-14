@@ -1,5 +1,7 @@
 # plantuml-rs
 
+[Telegram-канал](https://t.me/ArchTeamAI) · [X (Twitter)](https://x.com/askid_mobile)
+
 **Pure Rust движок PlantUML: схема либо нарисована со всем содержимым, либо вы получаете понятную ошибку с номером строки.**
 
 [![License](https://img.shields.io/badge/license-MIT%2FApache--2.0-blue.svg)](LICENSE-MIT)
